@@ -2,6 +2,19 @@
 
 An interactive 2D physics simulation built in Python and Pygame that lets you test how gravity, air thickness, object shape, and mass affect falling objects on **Earth** versus **Mars**.
 
+
+## Controlled Experiment: Earth vs. Mars
+To compare both environments fairly, the same **2.0 kg Sphere** ($C_d = 0.47$) is dropped from an identical height of **$h_0 = 11.16\text{ m}$**:
+
+| Phase | Earth ($g = 9.81\text{ m/s}^2$, $\rho = 1.23\text{ kg/m}^3$) | Mars ($g = 3.72\text{ m/s}^2$, $\rho = 0.02\text{ kg/m}^3$) |
+| :--- | :---: | :---: |
+| **Setup ($t = 0.0\text{s}$)** | ![Earth Setup](image1.png) | ![Mars Setup](image3.png) |
+| **Telemetry Drop ($t \approx 5\text{s}$)** | ![Earth Telemetry](image2.png) | ![Mars Telemetry](image4.png) |
+
+**Observation:** On Earth, stronger gravity accelerates the sphere quickly through dense air—producing multiple rapid bounces and large aerodynamic drag spikes. On Mars, weaker gravity and a thin atmosphere produce a slow, high-arcing bounce with minimal air resistance.
+
+
+
 ## Key Features
 * **Dual Planetary Environments:** Switch instantly between **Earth** (thick atmosphere, strong gravity) and **Mars** (thin atmosphere, weaker gravity) with custom skies, drifting clouds/dust, and terrain.
 * **4 Aerodynamic Shape Presets:** Test real-world drag profiles—**Streamlined Dart**, **Sphere**, **Cube**, and **Flat Plate / Parachute**—each using standard textbook drag coefficients ($C_d$).
